@@ -105,8 +105,5 @@
 - Error messages should appear at the top of the page if issues occur.
 - Database errors are logged to the PHP error log.
 
-## Disclaimer
-This application is based on a database design project by Mouad.
-
 ## License 
 All Rights Reserved.
